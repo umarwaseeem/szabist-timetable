@@ -1,0 +1,5808 @@
+{
+  "date": "2026-11-30",
+  "weekday": "Monday",
+  "semester": "Fall 2026",
+  "title": "Class Schedule - Monday, November 30, 2026 (Fall 2026)",
+  "fetchedAt": "2026-11-29T10:06:57.719Z",
+  "source": "https://zabdesk.szabist-isb.edu.pk/ZabNoticeboard/StudentNoticeboard.aspx",
+  "slots": [
+    {
+      "id": "1",
+      "label": "Slot 1",
+      "range": {
+        "start": 480,
+        "end": 660
+      }
+    },
+    {
+      "id": "2",
+      "label": "Slot 2",
+      "range": {
+        "start": 660,
+        "end": 840
+      }
+    },
+    {
+      "id": "3",
+      "label": "Slot 3",
+      "range": {
+        "start": 840,
+        "end": 1020
+      }
+    },
+    {
+      "id": "4",
+      "label": "Slot 4",
+      "range": {
+        "start": 1020,
+        "end": 1290
+      }
+    }
+  ],
+  "classes": [
+    {
+      "id": "1-bs-cs-1a-csc-1108-08-00-am-09-00-am",
+      "sr": 1,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1A",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Ammad Noor",
+      "room": "Lab 05",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1a-csc-1107-09-00-am-10-00-am",
+      "sr": 2,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1A",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Dr. Shahzad Latif",
+      "room": "Lab 05",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1a-csc-1103-10-15-am-11-45-am",
+      "sr": 3,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1A",
+      "course": {
+        "code": "CSC 1103",
+        "title": "Fundamentals of Programming",
+        "credits": "3,0"
+      },
+      "faculty": "Aniqa .",
+      "room": "Hall 1B",
+      "online": false,
+      "time": {
+        "raw": "10:15 AM - 11:45 AM",
+        "start": 615,
+        "end": 705
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1b-csc-1107-08-00-am-09-00-am",
+      "sr": 4,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1B",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Dr. Shahzad Latif",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1b-csc-1108-09-00-am-10-00-am",
+      "sr": 5,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1B",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Ehtasham Ul Haq",
+      "room": "201",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1b-csc-1102-10-15-am-11-45-am",
+      "sr": 6,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1B",
+      "course": {
+        "code": "CSC 1102",
+        "title": "English Composition and Comprehension",
+        "credits": "3,0"
+      },
+      "faculty": "Irrum Arif .",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "10:15 AM - 11:45 AM",
+        "start": 615,
+        "end": 705
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1c-csc-1108-08-00-am-09-00-am",
+      "sr": 7,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1C",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Ehtasham Ul Haq",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1c-csc-1107-09-00-am-10-00-am",
+      "sr": 8,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1C",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Awais Mahmood",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1c-csc-1103-10-15-am-11-45-am",
+      "sr": 9,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1C",
+      "course": {
+        "code": "CSC 1103",
+        "title": "Fundamentals of Programming",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Saad Malik",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "10:15 AM - 11:45 AM",
+        "start": 615,
+        "end": 705
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1d-csc-1107-08-00-am-09-00-am",
+      "sr": 10,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1D",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Ahmad Saeed",
+      "room": "201",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1d-csc-1108-09-00-am-10-00-am",
+      "sr": 11,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1D",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Iqra Yasmin",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-1d-csc-1103-10-15-am-11-45-am",
+      "sr": 12,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1D",
+      "course": {
+        "code": "CSC 1103",
+        "title": "Fundamentals of Programming",
+        "credits": "3,0"
+      },
+      "faculty": "Amjad Saleem Rana",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "10:15 AM - 11:45 AM",
+        "start": 615,
+        "end": 705
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-2a-csc-2101-09-30-am-11-00-am",
+      "sr": 13,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2A",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "Sana Jaffery",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-2a-csc-1208-11-00-am-12-30-pm",
+      "sr": 14,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2A",
+      "course": {
+        "code": "CSC 1208",
+        "title": "Object Oriented Programming Techniques",
+        "credits": "3,0"
+      },
+      "faculty": "Ayyaz Altaf Mirza",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:30 PM",
+        "start": 660,
+        "end": 750
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-2b-csc-2101-08-00-am-09-30-am",
+      "sr": 15,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2B",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Adeel Ashraf",
+      "room": "206",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-2b-csc-1208-09-30-am-11-00-am",
+      "sr": 16,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2B",
+      "course": {
+        "code": "CSC 1208",
+        "title": "Object Oriented Programming Techniques",
+        "credits": "3,0"
+      },
+      "faculty": "Ayyaz Altaf Mirza",
+      "room": "206",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-2c-csc-1206-08-00-am-09-30-am",
+      "sr": 17,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2C",
+      "course": {
+        "code": "CSC 1206",
+        "title": "Probability and Statistics",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Tanveer Kifayat",
+      "room": "302",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-2c-csc-2101-09-30-am-11-00-am",
+      "sr": 18,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2C",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Adeel Ashraf",
+      "room": "302",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3a-cscl-2102-08-00-am-10-00-am",
+      "sr": 19,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3A",
+      "course": {
+        "code": "CSCL 2102",
+        "title": "Lab: Data Structures and Algorithms",
+        "credits": "0,1"
+      },
+      "faculty": "Khawaja Muhammad Wasi Shahzad",
+      "room": "Lab 06",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 10:00 AM",
+        "start": 480,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3a-cscl-3105-10-00-am-12-00-pm",
+      "sr": 20,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3A",
+      "course": {
+        "code": "CSCL 3105",
+        "title": "Lab: Computer Organization and Assembly Language",
+        "credits": "0,1"
+      },
+      "faculty": "Muhammad Ishfaq",
+      "room": "Auditorium",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3b-cscl-3105-08-00-am-10-00-am",
+      "sr": 21,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3B",
+      "course": {
+        "code": "CSCL 3105",
+        "title": "Lab: Computer Organization and Assembly Language",
+        "credits": "0,1"
+      },
+      "faculty": "Sohail Ahmad",
+      "room": "Lab 02",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 10:00 AM",
+        "start": 480,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3b-cscl-2102-10-00-am-12-00-pm",
+      "sr": 22,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3B",
+      "course": {
+        "code": "CSCL 2102",
+        "title": "Lab: Data Structures and Algorithms",
+        "credits": "0,1"
+      },
+      "faculty": "Khawaja Muhammad Wasi Shahzad",
+      "room": "Lab 02",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3c-cscl-2102-08-00-am-10-00-am",
+      "sr": 23,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3C",
+      "course": {
+        "code": "CSCL 2102",
+        "title": "Lab: Data Structures and Algorithms",
+        "credits": "0,1"
+      },
+      "faculty": "Adeel Ahmed",
+      "room": "Lab 03",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 10:00 AM",
+        "start": 480,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3c-cscl-3105-10-00-am-12-00-pm",
+      "sr": 24,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3C",
+      "course": {
+        "code": "CSCL 3105",
+        "title": "Lab: Computer Organization and Assembly Language",
+        "credits": "0,1"
+      },
+      "faculty": "Sohail Ahmad",
+      "room": "Lab 03",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3d-cscl-3106-08-00-am-10-00-am",
+      "sr": 25,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3D",
+      "course": {
+        "code": "CSCL 3106",
+        "title": "Lab: Human Computer Interaction and Computer Graph",
+        "credits": "0,1"
+      },
+      "faculty": "Bushra Shafi",
+      "room": "Lab 04",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 10:00 AM",
+        "start": 480,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-3d-cscl-2102-10-00-am-12-00-pm",
+      "sr": 26,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3D",
+      "course": {
+        "code": "CSCL 2102",
+        "title": "Lab: Data Structures and Algorithms",
+        "credits": "0,1"
+      },
+      "faculty": "Adeel Ahmed",
+      "room": "Lab 04",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-cs-5a-csc-3108-09-30-am-10-30-am",
+      "sr": 27,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5A",
+      "course": {
+        "code": "CSC 3108",
+        "title": "Advanced Database Management Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Zahida . Khalid",
+      "room": "NB-209",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 10:30 AM",
+        "start": 570,
+        "end": 630
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bs-cs-5b-csc-3109-08-00-am-09-30-am",
+      "sr": 28,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5B",
+      "course": {
+        "code": "CSC 3109",
+        "title": "Software Engineering",
+        "credits": "3,0"
+      },
+      "faculty": "Zahida . Khalid",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bs-cs-5b-csc-3201-09-30-am-11-00-am",
+      "sr": 29,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5B",
+      "course": {
+        "code": "CSC 3201",
+        "title": "Compiler Construction",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Nadeem Khokhar",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bs-cs-5c-csc-3111-08-00-am-10-00-am",
+      "sr": 30,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5C",
+      "course": {
+        "code": "CSC 3111",
+        "title": "Entrepreneurship",
+        "credits": "2,0"
+      },
+      "faculty": "Arslan Khurshid",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 10:00 AM",
+        "start": 480,
+        "end": 600
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bs-cs-5c-csc-3110-10-00-am-12-00-pm",
+      "sr": 31,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5C",
+      "course": {
+        "code": "CSC 3110",
+        "title": "Community Service",
+        "credits": "2,0"
+      },
+      "faculty": "Iqra Riaz",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bs-cs-5d-csc-3110-08-00-am-10-00-am",
+      "sr": 32,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5D",
+      "course": {
+        "code": "CSC 3110",
+        "title": "Community Service",
+        "credits": "2,0"
+      },
+      "faculty": "Iqra Riaz",
+      "room": "NB-203",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 10:00 AM",
+        "start": 480,
+        "end": 600
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bs-cs-5d-csc-3111-10-00-am-12-00-pm",
+      "sr": 33,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5D",
+      "course": {
+        "code": "CSC 3111",
+        "title": "Entrepreneurship",
+        "credits": "2,0"
+      },
+      "faculty": "Dr. Muhammad Ali Babar",
+      "room": "NB-203",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bs-se-1a-csc-1108-08-00-am-09-00-am",
+      "sr": 34,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1A",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Tooba Abdul Qudoos Khan",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-1a-csc-1107-09-00-am-10-00-am",
+      "sr": 35,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1A",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Hira Jahangir",
+      "room": "202",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-1a-csc-1103-10-15-am-11-45-am",
+      "sr": 36,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1A",
+      "course": {
+        "code": "CSC 1103",
+        "title": "Fundamentals of Programming",
+        "credits": "3,0"
+      },
+      "faculty": "Reema Tariq",
+      "room": "202",
+      "online": false,
+      "time": {
+        "raw": "10:15 AM - 11:45 AM",
+        "start": 615,
+        "end": 705
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-1b-csc-1107-08-00-am-09-00-am",
+      "sr": 37,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1B",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Hira Jehangir",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-1b-csc-1108-09-00-am-10-00-am",
+      "sr": 38,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1B",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Tooba Abdul Qudoos Khan",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-1b-cscl-1103-10-00-am-12-00-pm",
+      "sr": 39,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1B",
+      "course": {
+        "code": "CSCL 1103",
+        "title": "Lab: Fundamentals of Programming",
+        "credits": "0,1"
+      },
+      "faculty": "Syed Haseeb Amjad",
+      "room": "Lab 06",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-2a-csc-1206-08-00-am-09-30-am",
+      "sr": 40,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2A",
+      "course": {
+        "code": "CSC 1206",
+        "title": "Probability and Statistics",
+        "credits": "3,0"
+      },
+      "faculty": "Malik Hafeez Akhtar",
+      "room": "305",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-2a-csc-1109-09-30-am-11-30-am",
+      "sr": 41,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2A",
+      "course": {
+        "code": "CSC 1109",
+        "title": "Pakistan Studies",
+        "credits": "2,0"
+      },
+      "faculty": "Fouzia Imtiaz",
+      "room": "305",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:30 AM",
+        "start": 570,
+        "end": 690
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-2b-csc-2101-08-00-am-09-30-am",
+      "sr": 42,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2B",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "Sarah Saba",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-2b-csc-1208-09-30-am-11-00-am",
+      "sr": 43,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2B",
+      "course": {
+        "code": "CSC 1208",
+        "title": "Object Oriented Programming Techniques",
+        "credits": "3,0"
+      },
+      "faculty": "Zainab Iftikhar Chaudhary",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-3a-csc-2206-08-00-am-09-30-am",
+      "sr": 44,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3A",
+      "course": {
+        "code": "CSC 2206",
+        "title": "Linear Algebra",
+        "credits": "3,0"
+      },
+      "faculty": "Arisha Ali",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-3a-csc-2102-10-30-am-12-00-pm",
+      "sr": 45,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3A",
+      "course": {
+        "code": "CSC 2102",
+        "title": "Data Structures and Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Sheikh Abdul Wahab",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "10:30 AM - 12:00 PM",
+        "start": 630,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-se-3b-csc-3105-10-00-am-11-00-am",
+      "sr": 33,
+      "slot": "1",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3B",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Tehreem Saboor",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 11:00 AM",
+        "start": 600,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1a-csc-1107-08-00-am-09-00-am",
+      "sr": 46,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1A",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Muhammad - Kamran",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1a-csc-1108-09-00-am-10-00-am",
+      "sr": 47,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1A",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Talha Ahmed",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1a-csc-1102-10-15-am-11-45-am",
+      "sr": 48,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1A",
+      "course": {
+        "code": "CSC 1102",
+        "title": "English Composition and Comprehension",
+        "credits": "3,0"
+      },
+      "faculty": "SANA MARIAM",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "10:15 AM - 11:45 AM",
+        "start": 615,
+        "end": 705
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1b-csc-1107-08-00-am-09-00-am",
+      "sr": 49,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1B",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Muhammad Ishfaq",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1b-csc-1108-09-00-am-10-00-am",
+      "sr": 50,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1B",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Usama Irshad",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1b-csc-1102-10-15-am-11-45-am",
+      "sr": 51,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1B",
+      "course": {
+        "code": "CSC 1102",
+        "title": "English Composition and Comprehension",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Ameer Hamza Qureshi",
+      "room": "201",
+      "online": false,
+      "time": {
+        "raw": "10:15 AM - 11:45 AM",
+        "start": 615,
+        "end": 705
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1c-csc-1107-08-00-am-09-00-am",
+      "sr": 52,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1C",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Fatima . Baseer",
+      "room": "203",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1c-csc-1108-09-00-am-10-00-am",
+      "sr": 53,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1C",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Dr. Maria Zuraiz",
+      "room": "203",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1d-csc-1108-08-00-am-09-00-am",
+      "sr": 54,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1D",
+      "course": {
+        "code": "CSC 1108",
+        "title": "Introduction to Computer Science",
+        "credits": "2,0"
+      },
+      "faculty": "Mohabbat Ali",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1d-csc-1107-09-00-am-10-00-am",
+      "sr": 55,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1D",
+      "course": {
+        "code": "CSC 1107",
+        "title": "Applied Physics",
+        "credits": "2,0"
+      },
+      "faculty": "Muhammad - Kamran",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-1d-cscl-1107-10-00-am-12-00-pm",
+      "sr": 56,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1D",
+      "course": {
+        "code": "CSCL 1107",
+        "title": "Lab: Applied Physics",
+        "credits": "0,1"
+      },
+      "faculty": "Resham Siddique",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-2a-csc-2101-08-00-am-09-30-am",
+      "sr": 57,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2A",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Ameer Hamza Qureshi",
+      "room": "NB-207",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsai-2a-csc-1208-09-30-am-11-00-am",
+      "sr": 58,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2A",
+      "course": {
+        "code": "CSC 1208",
+        "title": "Object Oriented Programming Techniques",
+        "credits": "3,0"
+      },
+      "faculty": "Syed Muhammad Muslim Rizvi",
+      "room": "NB-207",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsai-2b-csc-2101-08-00-am-09-30-am",
+      "sr": 59,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2B",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "Syed Gulfam",
+      "room": "306",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-2b-csc-1208-09-30-am-11-00-am",
+      "sr": 60,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2B",
+      "course": {
+        "code": "CSC 1208",
+        "title": "Object Oriented Programming Techniques",
+        "credits": "3,0"
+      },
+      "faculty": "Saad Irfan khan",
+      "room": "306",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-2c-csc-2101-08-00-am-09-30-am",
+      "sr": 61,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2C",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "SANA MARIAM",
+      "room": "NB-208",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:30 AM",
+        "start": 480,
+        "end": 570
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-2c-csc-1206-09-30-am-11-00-am",
+      "sr": 62,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2C",
+      "course": {
+        "code": "CSC 1206",
+        "title": "Probability and Statistics",
+        "credits": "3,0"
+      },
+      "faculty": "Khadija Sarfraz",
+      "room": "NB-205",
+      "online": false,
+      "time": {
+        "raw": "09:30 AM - 11:00 AM",
+        "start": 570,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsai-3a-csc-1211-10-00-am-12-00-pm",
+      "sr": 63,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3A",
+      "course": {
+        "code": "CSC 1211",
+        "title": "Ideology and Constitution of Pakistan",
+        "credits": "2,0"
+      },
+      "faculty": "Ihtiram Ul Haq",
+      "room": "NB-208",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsai-3b-csc-1211-08-00-am-10-00-am",
+      "sr": 64,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3B",
+      "course": {
+        "code": "CSC 1211",
+        "title": "Ideology and Constitution of Pakistan",
+        "credits": "2,0"
+      },
+      "faculty": "Arfa Khan",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 10:00 AM",
+        "start": 480,
+        "end": 600
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsai-3b-csc-3206-10-00-am-11-00-am",
+      "sr": 65,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3B",
+      "course": {
+        "code": "CSC 3206",
+        "title": "Artificial Intelligence",
+        "credits": "2,0"
+      },
+      "faculty": "Khurram Shahzad",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 11:00 AM",
+        "start": 600,
+        "end": 660
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsai-3c-csc-3105-08-00-am-09-00-am",
+      "sr": 66,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3C",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Raheel Ahmed",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 09:00 AM",
+        "start": 480,
+        "end": 540
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsai-3c-csc-3206-09-00-am-10-00-am",
+      "sr": 67,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3C",
+      "course": {
+        "code": "CSC 3206",
+        "title": "Artificial Intelligence",
+        "credits": "2,0"
+      },
+      "faculty": "Muhammad Ali-CS",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "09:00 AM - 10:00 AM",
+        "start": 540,
+        "end": 600
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsai-3c-csc-1211-10-00-am-12-00-pm",
+      "sr": 68,
+      "slot": "1",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3C",
+      "course": {
+        "code": "CSC 1211",
+        "title": "Ideology and Constitution of Pakistan",
+        "credits": "2,0"
+      },
+      "faculty": "Arfa Khan",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsba-3a-bsa-2304-08-00-am-11-00-am",
+      "sr": 69,
+      "slot": "1",
+      "department": "Management Sciences",
+      "program": "BSBA",
+      "section": "BSBA-3A",
+      "course": {
+        "code": "BSA 2304",
+        "title": "Microeconomics",
+        "credits": "3,0"
+      },
+      "faculty": "Samina Islam",
+      "room": "101",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 11:00 AM",
+        "start": 480,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bs-psyc-3-bsss3-psy-1203-08-00-am-11-00-am",
+      "sr": 70,
+      "slot": "1",
+      "department": "Social Sciences",
+      "program": "BS Psychology",
+      "section": "BS Psyc 3/ BSSS3",
+      "course": {
+        "code": "PSY 1203",
+        "title": "English for Academic Purposes",
+        "credits": null
+      },
+      "faculty": "Summaya Amra",
+      "room": "NB-210",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 11:00 AM",
+        "start": 480,
+        "end": 660
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "1-bsms-3a-md-4893-08-00-am-11-00-am",
+      "sr": 71,
+      "slot": "1",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 3A",
+      "course": {
+        "code": "MD 4893",
+        "title": "Environmental Journalism",
+        "credits": "3,0"
+      },
+      "faculty": "Shabbir Ahmad",
+      "room": "TV Studio",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 11:00 AM",
+        "start": 480,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsms-3b-md-3505-08-00-am-11-00-am",
+      "sr": 72,
+      "slot": "1",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 3B",
+      "course": {
+        "code": "MD 3505",
+        "title": "Principles of Journalism",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Ikram",
+      "room": "Media Lab",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 11:00 AM",
+        "start": 480,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "1-bsms-8a-md-4808-08-00-am-11-00-am",
+      "sr": 73,
+      "slot": "1",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 8A",
+      "course": {
+        "code": "MD 4808",
+        "title": "Thesis-II",
+        "credits": "0,3"
+      },
+      "faculty": "Dr. Naveed Ullah Hashmi",
+      "room": "208",
+      "online": false,
+      "time": {
+        "raw": "08:00 AM - 11:00 AM",
+        "start": 480,
+        "end": 660
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-1a-cscl-1108-12-00-pm-02-00-pm",
+      "sr": 1,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1A",
+      "course": {
+        "code": "CSCL 1108",
+        "title": "Lab: Introduction to Computer Science",
+        "credits": "0,1"
+      },
+      "faculty": "Bushra Shafi",
+      "room": "Lab 01",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-1b-cscl-1103-12-00-pm-02-00-pm",
+      "sr": 2,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1B",
+      "course": {
+        "code": "CSCL 1103",
+        "title": "Lab: Fundamentals of Programming",
+        "credits": "0,1"
+      },
+      "faculty": "Muhammad Ishfaq",
+      "room": "Lab 02",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-1c-cscl-1108-12-00-pm-02-00-pm",
+      "sr": 3,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1C",
+      "course": {
+        "code": "CSCL 1108",
+        "title": "Lab: Introduction to Computer Science",
+        "credits": "0,1"
+      },
+      "faculty": "Usama Irshad",
+      "room": "Lab 03",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-1d-cscl-1103-12-00-pm-02-00-pm",
+      "sr": 4,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-1D",
+      "course": {
+        "code": "CSCL 1103",
+        "title": "Lab: Fundamentals of Programming",
+        "credits": "0,1"
+      },
+      "faculty": "Ammad Noor",
+      "room": "Lab 04",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-2a-csc-1206-12-30-pm-02-00-pm",
+      "sr": 5,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2A",
+      "course": {
+        "code": "CSC 1206",
+        "title": "Probability and Statistics",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Saad Malik",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-2b-csc-1206-11-00-am-12-30-pm",
+      "sr": 6,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2B",
+      "course": {
+        "code": "CSC 1206",
+        "title": "Probability and Statistics",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Tanveer Kifayat",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:30 PM",
+        "start": 660,
+        "end": 750
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-2c-csc-1208-11-00-am-12-30-pm",
+      "sr": 7,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-2C",
+      "course": {
+        "code": "CSC 1208",
+        "title": "Object Oriented Programming Techniques",
+        "credits": "3,0"
+      },
+      "faculty": "Syed Muhammad Muslim Rizvi",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:30 PM",
+        "start": 660,
+        "end": 750
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3a-csc-3105-12-00-pm-01-00-pm",
+      "sr": 8,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3A",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Dr. Shahzad Latif",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:00 PM",
+        "start": 720,
+        "end": 780
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3a-csc-3106-01-00-pm-02-00-pm",
+      "sr": 9,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3A",
+      "course": {
+        "code": "CSC 3106",
+        "title": "Human Computer Interaction and Computer Graphics",
+        "credits": "2,0"
+      },
+      "faculty": "Zahida . Khalid",
+      "room": "306",
+      "online": false,
+      "time": {
+        "raw": "01:00 PM - 02:00 PM",
+        "start": 780,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3b-csc-3106-12-00-pm-01-00-pm",
+      "sr": 10,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3B",
+      "course": {
+        "code": "CSC 3106",
+        "title": "Human Computer Interaction and Computer Graphics",
+        "credits": "2,0"
+      },
+      "faculty": "Dr. Ghawar Said",
+      "room": "206",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:00 PM",
+        "start": 720,
+        "end": 780
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3b-csc-1201-01-00-pm-02-30-pm",
+      "sr": 11,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3B",
+      "course": {
+        "code": "CSC 1201",
+        "title": "Discrete Mathematical Structures",
+        "credits": "3,0"
+      },
+      "faculty": "Kamran Suhaib",
+      "room": "206",
+      "online": false,
+      "time": {
+        "raw": "01:00 PM - 02:30 PM",
+        "start": 780,
+        "end": 870
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3c-csc-3106-12-00-pm-01-00-pm",
+      "sr": 12,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3C",
+      "course": {
+        "code": "CSC 3106",
+        "title": "Human Computer Interaction and Computer Graphics",
+        "credits": "2,0"
+      },
+      "faculty": "Hasnain Tahir",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:00 PM",
+        "start": 720,
+        "end": 780
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3c-csc-3105-01-00-pm-02-00-pm",
+      "sr": 13,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3C",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Syed Mehdi Abbas Shah",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "01:00 PM - 02:00 PM",
+        "start": 780,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3d-csc-3105-12-00-pm-01-00-pm",
+      "sr": 14,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3D",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Fatima Baseer",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:00 PM",
+        "start": 720,
+        "end": 780
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-3d-csc-3106-01-00-pm-02-00-pm",
+      "sr": 15,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3D",
+      "course": {
+        "code": "CSC 3106",
+        "title": "Human Computer Interaction and Computer Graphics",
+        "credits": "2,0"
+      },
+      "faculty": "Hasnain Tahir",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "01:00 PM - 02:00 PM",
+        "start": 780,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-4a-csc-2203-12-30-pm-02-00-pm",
+      "sr": 16,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4A",
+      "course": {
+        "code": "CSC 2203",
+        "title": "Database Systems",
+        "credits": "3,0"
+      },
+      "faculty": "Saira Shaheen",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-4b-csc-2206-12-30-pm-02-00-pm",
+      "sr": 17,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4B",
+      "course": {
+        "code": "CSC 2206",
+        "title": "Linear Algebra",
+        "credits": "3,0"
+      },
+      "faculty": "ABDUL MOQEET",
+      "room": "202",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-4c-csc-2206-12-30-pm-02-00-pm",
+      "sr": 18,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4C",
+      "course": {
+        "code": "CSC 2206",
+        "title": "Linear Algebra",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Tazeen Athar",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-cs-5a-csc-3201-11-00-am-12-30-pm",
+      "sr": 19,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5A",
+      "course": {
+        "code": "CSC 3201",
+        "title": "Compiler Construction",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Nadeem Khokhar",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:30 PM",
+        "start": 660,
+        "end": 750
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bs-cs-5a-csc-3107-12-30-pm-01-30-pm",
+      "sr": 20,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5A",
+      "course": {
+        "code": "CSC 3107",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Awais Mahmood",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 01:30 PM",
+        "start": 750,
+        "end": 810
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bs-cs-5b-csc-3107-11-00-am-12-00-pm",
+      "sr": 21,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5B",
+      "course": {
+        "code": "CSC 3107",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Awais Mahmood",
+      "room": "NB-207",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:00 PM",
+        "start": 660,
+        "end": 720
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bs-cs-5b-csc-3108-01-30-pm-02-30-pm",
+      "sr": 22,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5B",
+      "course": {
+        "code": "CSC 3108",
+        "title": "Advanced Database Management Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Safi Ullah",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "01:30 PM - 02:30 PM",
+        "start": 810,
+        "end": 870
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bs-cs-5c-csc-3107-12-30-pm-01-30-pm",
+      "sr": 23,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5C",
+      "course": {
+        "code": "CSC 3107",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Sagher Abbas",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 01:30 PM",
+        "start": 750,
+        "end": 810
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bs-cs-5d-csc-3107-12-00-pm-01-00-pm",
+      "sr": 24,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5D",
+      "course": {
+        "code": "CSC 3107",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Safi Ullah",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:00 PM",
+        "start": 720,
+        "end": 780
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bs-cs-5d-csc-3108-01-00-pm-02-00-pm",
+      "sr": 25,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5D",
+      "course": {
+        "code": "CSC 3108",
+        "title": "Advanced Database Management Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Talha Ahmed",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "01:00 PM - 02:00 PM",
+        "start": 780,
+        "end": 840
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bs-se-1a-cscl-1108-12-00-pm-02-00-pm",
+      "sr": 26,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1A",
+      "course": {
+        "code": "CSCL 1108",
+        "title": "Lab: Introduction to Computer Science",
+        "credits": "0,1"
+      },
+      "faculty": "Muhammad Farooq",
+      "room": "Lab 06",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-1b-csc-1103-12-00-pm-01-30-pm",
+      "sr": 27,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-1B",
+      "course": {
+        "code": "CSC 1103",
+        "title": "Fundamentals of Programming",
+        "credits": "3,0"
+      },
+      "faculty": "Hamza Imran",
+      "room": "305",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:30 PM",
+        "start": 720,
+        "end": 810
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-2a-csc-2101-11-30-am-01-00-pm",
+      "sr": 28,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2A",
+      "course": {
+        "code": "CSC 2101",
+        "title": "Communication and Presentation Skills",
+        "credits": "3,0"
+      },
+      "faculty": "Sarah Saba",
+      "room": "306",
+      "online": false,
+      "time": {
+        "raw": "11:30 AM - 01:00 PM",
+        "start": 690,
+        "end": 780
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-2a-csc-1207-01-00-pm-02-00-pm",
+      "sr": 29,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2A",
+      "course": {
+        "code": "CSC 1207",
+        "title": "Digital Logic Design",
+        "credits": "2,0"
+      },
+      "faculty": "Maria Hamid",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "01:00 PM - 02:00 PM",
+        "start": 780,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-2b-csc-1207-11-00-am-12-00-pm",
+      "sr": 30,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2B",
+      "course": {
+        "code": "CSC 1207",
+        "title": "Digital Logic Design",
+        "credits": "2,0"
+      },
+      "faculty": "Maria Hamid",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:00 PM",
+        "start": 660,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-2b-csc-1109-12-00-pm-02-00-pm",
+      "sr": 31,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-2B",
+      "course": {
+        "code": "CSC 1109",
+        "title": "Pakistan Studies",
+        "credits": "2,0"
+      },
+      "faculty": "Fouzia Imtiaz",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-3a-csc-te10-psychology-12-30-pm-02-30-pm",
+      "sr": 32,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3A",
+      "course": {
+        "code": null,
+        "title": "CSC TE10 Psychology",
+        "credits": "2,0"
+      },
+      "faculty": "Arooj Akram",
+      "room": "302",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:30 PM",
+        "start": 750,
+        "end": 870
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-3b-csc-3109-11-00-am-12-30-pm",
+      "sr": 33,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3B",
+      "course": {
+        "code": "CSC 3109",
+        "title": "Software Engineering",
+        "credits": "3,0"
+      },
+      "faculty": "Tooba Abdul Qudoos Khan",
+      "room": "203",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:30 PM",
+        "start": 660,
+        "end": 750
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-3b-csc-2102-12-30-pm-02-00-pm",
+      "sr": 34,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3B",
+      "course": {
+        "code": "CSC 2102",
+        "title": "Data Structures and Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Zainab Iftikhar Chaudhary",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bs-se-4b-sec-2406-12-00-pm-01-30-pm",
+      "sr": 3,
+      "slot": "2",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4B",
+      "course": {
+        "code": "SEC 2406",
+        "title": "Software Design and Architecture",
+        "credits": "3,0"
+      },
+      "faculty": "Tehreem Saboor",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:30 PM",
+        "start": 720,
+        "end": 810
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-1a-cscl-1108-12-00-pm-02-00-pm",
+      "sr": 35,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1A",
+      "course": {
+        "code": "CSCL 1108",
+        "title": "Lab: Introduction to Computer Science",
+        "credits": "0,1"
+      },
+      "faculty": "Muhammad Hasaan Mujtaba",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-1b-cscl-1103-12-00-pm-02-00-pm",
+      "sr": 36,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1B",
+      "course": {
+        "code": "CSCL 1103",
+        "title": "Lab: Fundamentals of Programming",
+        "credits": "0,1"
+      },
+      "faculty": "Zahra Khalid Butt",
+      "room": "Lab 05",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 02:00 PM",
+        "start": 720,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-1c-cscl-1108-10-00-am-12-00-pm",
+      "sr": 37,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1C",
+      "course": {
+        "code": "CSCL 1108",
+        "title": "Lab: Introduction to Computer Science",
+        "credits": "0,1"
+      },
+      "faculty": "Saba Adnan",
+      "room": "Lab 05",
+      "online": false,
+      "time": {
+        "raw": "10:00 AM - 12:00 PM",
+        "start": 600,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-1c-csc-1101-12-00-pm-01-30-pm",
+      "sr": 38,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1C",
+      "course": {
+        "code": "CSC 1101",
+        "title": "Calculus and Analytical Geometry",
+        "credits": "3,0"
+      },
+      "faculty": "Abdul Basit Khan",
+      "room": "201",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:30 PM",
+        "start": 720,
+        "end": 810
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-1d-csc-1101-12-30-pm-02-00-pm",
+      "sr": 39,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-1D",
+      "course": {
+        "code": "CSC 1101",
+        "title": "Calculus and Analytical Geometry",
+        "credits": "3,0"
+      },
+      "faculty": "Khalid Iqbal Mahr",
+      "room": "203",
+      "online": false,
+      "time": {
+        "raw": "12:.30 PM - 02:00 PM",
+        "start": 1800,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-2a-csc-1207-11-00-am-12-00-pm",
+      "sr": 40,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2A",
+      "course": {
+        "code": "CSC 1207",
+        "title": "Digital Logic Design",
+        "credits": "2,0"
+      },
+      "faculty": "Talha Ahmed",
+      "room": "NB-210",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:00 PM",
+        "start": 660,
+        "end": 720
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bsai-2b-csc-1207-11-00-am-12-30-pm",
+      "sr": 41,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2B",
+      "course": {
+        "code": "CSC 1207",
+        "title": "Digital Logic Design",
+        "credits": "2,0"
+      },
+      "faculty": "Tayyaba Shireen",
+      "room": "302",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:30 PM",
+        "start": 660,
+        "end": 750
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-2c-csc-1207-11-00-am-12-00-pm",
+      "sr": 42,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-2C",
+      "course": {
+        "code": "CSC 1207",
+        "title": "Digital Logic Design",
+        "credits": "2,0"
+      },
+      "faculty": "Fatima . Baseer",
+      "room": "NB-205",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:00 PM",
+        "start": 660,
+        "end": 720
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsai-3a-csc-2102-12-00-pm-01-30-pm",
+      "sr": 43,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3A",
+      "course": {
+        "code": "CSC 2102",
+        "title": "Data Structures and Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Sobia Rasheed Malik",
+      "room": "NB-207",
+      "online": false,
+      "time": {
+        "raw": "12:00 PM - 01:30 PM",
+        "start": 720,
+        "end": 810
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bsai-3b-csc-1201-11-00-am-12-30-pm",
+      "sr": 44,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3B",
+      "course": {
+        "code": "CSC 1201",
+        "title": "Discrete Mathematical Structures",
+        "credits": "3,0"
+      },
+      "faculty": "Sophia Siddique",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "11:00 AM - 12:30 PM",
+        "start": 660,
+        "end": 750
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bsai-3b-csc-3105-12-30-pm-01-30-pm",
+      "sr": 45,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3B",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Saad Irfan khan",
+      "room": "NB-203",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 01:30 PM",
+        "start": 750,
+        "end": 810
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bsai-3c-csc-2102-12-30-pm-02-00-pm",
+      "sr": 46,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3C",
+      "course": {
+        "code": "CSC 2102",
+        "title": "Data Structures and Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Ghaffar Ahmed",
+      "room": "NB-208",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bsai-3d-csc-1202-12-30-pm-02-00-pm",
+      "sr": 47,
+      "slot": "2",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3D",
+      "course": {
+        "code": "CSC 1202",
+        "title": "Multivariate Calculus",
+        "credits": "3,0"
+      },
+      "faculty": "Misbah Rasheed",
+      "room": "NB-210",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bsba-3a-bsa-2301-11-10-am-02-10-pm",
+      "sr": 48,
+      "slot": "2",
+      "department": "Management Sciences",
+      "program": "BSBA",
+      "section": "BSBA-3A",
+      "course": {
+        "code": "BSA 2301",
+        "title": "Business Statistics",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Nasir Munir",
+      "room": "101",
+      "online": false,
+      "time": {
+        "raw": "11:10 AM - 02:10 PM",
+        "start": 670,
+        "end": 850
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsss-3-4-5-a-ss-4413-11-10-am-02-10-pm",
+      "sr": 49,
+      "slot": "2",
+      "department": "Social Sciences",
+      "program": "BSSS",
+      "section": "BSSS - 3 / 4 / 5 - A",
+      "course": {
+        "code": "SS 4413",
+        "title": "Theories and Approaches of International Relations",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Nosherwan Adil",
+      "room": "NB-209",
+      "online": false,
+      "time": {
+        "raw": "11:10 AM - 02:10 PM",
+        "start": 670,
+        "end": 850
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "2-bsms-2a-md-3601-11-10-am-02-10-pm",
+      "sr": 50,
+      "slot": "2",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 2A",
+      "course": {
+        "code": "MD 3601",
+        "title": "Art of Music",
+        "credits": "3,0"
+      },
+      "faculty": "Zainab Zia Dar",
+      "room": "TV Studio",
+      "online": false,
+      "time": {
+        "raw": "11:10 AM - 02:10 PM",
+        "start": 670,
+        "end": 850
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsms-3b-md-2427-11-10-am-02-10-pm",
+      "sr": 51,
+      "slot": "2",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 3B",
+      "course": {
+        "code": "MD 2427",
+        "title": "Design Practices-I",
+        "credits": "3,0"
+      },
+      "faculty": "Abeerah Mehreen",
+      "room": "Media Lab",
+      "online": false,
+      "time": {
+        "raw": "11:10 AM - 02:10 PM",
+        "start": 670,
+        "end": 850
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsms-3a-md-2323-11-10-am-02-10-pm",
+      "sr": 52,
+      "slot": "2",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 3A",
+      "course": {
+        "code": "MD 2323",
+        "title": "Production Practices-I",
+        "credits": "3,0"
+      },
+      "faculty": "Naseer . Ahmed",
+      "room": "FM Radio",
+      "online": false,
+      "time": {
+        "raw": "11:10 AM - 02:10 PM",
+        "start": 670,
+        "end": 850
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "2-bsms-4a-md-2325-11-10-am-02-10-pm",
+      "sr": 53,
+      "slot": "2",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 4A",
+      "course": {
+        "code": "MD 2325",
+        "title": "Media Research",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Riaz Raza",
+      "room": "208",
+      "online": false,
+      "time": {
+        "raw": "11:10 AM - 02:10 PM",
+        "start": 670,
+        "end": 850
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-3d-csc-2102-02-00-pm-03-30-pm",
+      "sr": 1,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-3D",
+      "course": {
+        "code": "CSC 2102",
+        "title": "Data Structures and Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Sagher Abbas",
+      "room": "305",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-4a-csc-3202-02-00-pm-03-30-pm",
+      "sr": 2,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4A",
+      "course": {
+        "code": "CSC 3202",
+        "title": "Design and Analysis of Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Rana Faisal Hayat",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-4a-csc-2204-03-30-pm-05-00-pm",
+      "sr": 3,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4A",
+      "course": {
+        "code": "CSC 2204",
+        "title": "Finite Automata Theory and Formal Languages",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Nadeem Khokhar",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-4b-csc-2203-02-00-pm-03-30-pm",
+      "sr": 4,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4B",
+      "course": {
+        "code": "CSC 2203",
+        "title": "Database Systems",
+        "credits": "3,0"
+      },
+      "faculty": "Aniqa .",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-4b-csc-2204-03-30-pm-05-00-pm",
+      "sr": 5,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4B",
+      "course": {
+        "code": "CSC 2204",
+        "title": "Finite Automata Theory and Formal Languages",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Maria Zuraiz",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-4c-csc-3202-02-00-pm-03-30-pm",
+      "sr": 6,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4C",
+      "course": {
+        "code": "CSC 3202",
+        "title": "Design and Analysis of Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Ayyaz Altaf Mirza",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-4c-csc-2203-03-30-pm-05-00-pm",
+      "sr": 7,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-4C",
+      "course": {
+        "code": "CSC 2203",
+        "title": "Database Systems",
+        "credits": "3,0"
+      },
+      "faculty": "Saira Shaheen",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-5e-csc-3109-02-00-pm-03-30-pm",
+      "sr": 8,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5E",
+      "course": {
+        "code": "CSC 3109",
+        "title": "Software Engineering",
+        "credits": "3,0"
+      },
+      "faculty": "Awais Mahmood",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bs-cs-5e-csc-3107-03-30-pm-04-30-pm",
+      "sr": 9,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5E",
+      "course": {
+        "code": "CSC 3107",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Safi Ullah",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 04:30 PM",
+        "start": 930,
+        "end": 990
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bs-cs-6a-cscl-4101-02-00-pm-04-00-pm",
+      "sr": 10,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6A",
+      "course": {
+        "code": "CSCL 4101",
+        "title": "Lab: Artificial Intelligence",
+        "credits": "0,1"
+      },
+      "faculty": "Wasif Zahoor Chohan",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 04:00 PM",
+        "start": 840,
+        "end": 960
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-6a-cscl-3205-04-00-pm-06-00-pm",
+      "sr": 11,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6A",
+      "course": {
+        "code": "CSCL 3205",
+        "title": "Lab: Computer Networks and Data Communications",
+        "credits": "0,1"
+      },
+      "faculty": "Adeel Ahmed",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 06:00 PM",
+        "start": 960,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-6b-csc-4101-02-00-pm-03-30-pm",
+      "sr": 12,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6B",
+      "course": {
+        "code": "CSC 4101",
+        "title": "Artificial Intelligence",
+        "credits": "3,0"
+      },
+      "faculty": "Saira Shaheen",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-6c-cscl-3205-02-00-pm-04-00-pm",
+      "sr": 13,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6C",
+      "course": {
+        "code": "CSCL 3205",
+        "title": "Lab: Computer Networks and Data Communications",
+        "credits": "0,1"
+      },
+      "faculty": "Adeel Ahmed",
+      "room": "Lab 02",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 04:00 PM",
+        "start": 840,
+        "end": 960
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-6c-cscl-4101-04-00-pm-06-00-pm",
+      "sr": 14,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6C",
+      "course": {
+        "code": "CSCL 4101",
+        "title": "Lab: Artificial Intelligence",
+        "credits": "0,1"
+      },
+      "faculty": "Muhammad Ishfaq",
+      "room": "Lab 01",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 06:00 PM",
+        "start": 960,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-7a-csc-4106-02-00-pm-03-30-pm",
+      "sr": 15,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7A",
+      "course": {
+        "code": "CSC 4106",
+        "title": "Parallel and Distributed Computing",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Danish Mahmood",
+      "room": "NB-203",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bs-cs-7a-csc-4102-03-30-pm-05-00-pm",
+      "sr": 16,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7A",
+      "course": {
+        "code": "CSC 4102",
+        "title": "Professional Practices",
+        "credits": "3,0"
+      },
+      "faculty": "Hasnain Tahir",
+      "room": "NB-203",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bs-cs-7b-csc-4106-03-30-pm-05-00-pm",
+      "sr": 17,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7B",
+      "course": {
+        "code": "CSC 4106",
+        "title": "Parallel and Distributed Computing",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Muhammad Siraj Rathore",
+      "room": "302",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-cs-7c-csc-4504-03-30-pm-05-00-pm",
+      "sr": 18,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7C",
+      "course": {
+        "code": "CSC 4504",
+        "title": "Organizational Behavior",
+        "credits": "3,0"
+      },
+      "faculty": "Mussadiq Ali Khan",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bs-se-3a-cscl-3105-02-30-pm-04-30-pm",
+      "sr": 19,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3A",
+      "course": {
+        "code": "CSCL 3105",
+        "title": "Lab: Computer Organization and Assembly Language",
+        "credits": "0,1"
+      },
+      "faculty": "Muhammad Farooq",
+      "room": "Lab 04",
+      "online": false,
+      "time": {
+        "raw": "02:30 PM - 04:30 PM",
+        "start": 870,
+        "end": 990
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-3b-csc-1201-02-00-pm-03-30-pm",
+      "sr": 20,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-3B",
+      "course": {
+        "code": "CSC 1201",
+        "title": "Discrete Mathematical Structures",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Ibne Amin",
+      "room": "306",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-4a-cscl-2205-02-00-pm-04-00-pm",
+      "sr": 21,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4A",
+      "course": {
+        "code": "CSCL 2205",
+        "title": "Lab: Operating Systems",
+        "credits": "0,1"
+      },
+      "faculty": "Jawad Naseer",
+      "room": "Lab 03",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 04:00 PM",
+        "start": 840,
+        "end": 960
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-4a-cscl-2203-04-00-pm-06-00-pm",
+      "sr": 22,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4A",
+      "course": {
+        "code": "CSCL 2203",
+        "title": "Lab: Database Systems",
+        "credits": "0,1"
+      },
+      "faculty": "Syed Haseeb Amjad",
+      "room": "Lab 03",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 06:00 PM",
+        "start": 960,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-4b-cscl-2205-02-00-pm-04-00-pm",
+      "sr": 23,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4B",
+      "course": {
+        "code": "CSCL 2205",
+        "title": "Lab: Operating Systems",
+        "credits": "0,1"
+      },
+      "faculty": "Syed Haseeb Amjad",
+      "room": "Lab 01",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 04:00 PM",
+        "start": 840,
+        "end": 960
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-4b-cscl-2203-04-00-pm-06-00-pm",
+      "sr": 24,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4B",
+      "course": {
+        "code": "CSCL 2203",
+        "title": "Lab: Database Systems",
+        "credits": "0,1"
+      },
+      "faculty": "Jaweria Zameer",
+      "room": "Lab 01",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 06:00 PM",
+        "start": 960,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-4c-csc-2203-02-00-pm-03-30-pm",
+      "sr": 25,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4C",
+      "course": {
+        "code": "CSC 2203",
+        "title": "Database Systems",
+        "credits": "3,0"
+      },
+      "faculty": "Haroon Siddique",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-4c-sec-2407-04-00-pm-05-00-pm",
+      "sr": 26,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4C",
+      "course": {
+        "code": "SEC 2407",
+        "title": "Software Requirement Engineering",
+        "credits": "2,0"
+      },
+      "faculty": "Iqra Yasmin",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 05:00 PM",
+        "start": 960,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-5a-sec-3604-02-00-pm-03-00-pm",
+      "sr": 27,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5A",
+      "course": {
+        "code": "SEC 3604",
+        "title": "Software Construction and Development",
+        "credits": "2,0"
+      },
+      "faculty": "Tooba Abdul Qudoos Khan",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:00 PM",
+        "start": 840,
+        "end": 900
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-5a-csc-3202-03-30-pm-05-00-pm",
+      "sr": 28,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5A",
+      "course": {
+        "code": "CSC 3202",
+        "title": "Design and Analysis of Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Zainab Iftikhar Chaudhary",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-5b-csc-3202-02-00-pm-03-30-pm",
+      "sr": 29,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5B",
+      "course": {
+        "code": "CSC 3202",
+        "title": "Design and Analysis of Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Fadia Shah",
+      "room": "201",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-5b-csc-1205-03-30-pm-05-00-pm",
+      "sr": 30,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5B",
+      "course": {
+        "code": "CSC 1205",
+        "title": "Technical and Business Writing",
+        "credits": "3,0"
+      },
+      "faculty": "Mina Zahid",
+      "room": "201",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-6a-sec-3608-02-00-pm-03-30-pm",
+      "sr": 31,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-6A",
+      "course": {
+        "code": "SEC 3608",
+        "title": "Software Quality Engineering and Testing",
+        "credits": "3,0"
+      },
+      "faculty": "Arfa Asaf",
+      "room": "202",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-6b-sec-3608-02-00-pm-03-30-pm",
+      "sr": 32,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-6B",
+      "course": {
+        "code": "SEC 3608",
+        "title": "Software Quality Engineering and Testing",
+        "credits": "3,0"
+      },
+      "faculty": "Iqra Yasmin",
+      "room": "203",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-6b-sec-4711-03-30-pm-05-00-pm",
+      "sr": 33,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-6B",
+      "course": {
+        "code": "SEC 4711",
+        "title": "Formal Methods in Software Engineering",
+        "credits": "3,0"
+      },
+      "faculty": "Arfa Asaf",
+      "room": "203",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-7a-sec-3603-02-00-pm-03-30-pm",
+      "sr": 34,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-7A",
+      "course": {
+        "code": "SEC 3603",
+        "title": "Software Project Management",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Qasim",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-7a-sec-4515-03-30-pm-05-00-pm",
+      "sr": 35,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-7A",
+      "course": {
+        "code": "SEC 4515",
+        "title": "Digital Image Processing",
+        "credits": "3,0"
+      },
+      "faculty": "Reema Tariq",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-7b-sec-3612-02-00-pm-03-30-pm",
+      "sr": 36,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-7B",
+      "course": {
+        "code": "SEC 3612",
+        "title": "Mobile Application Development",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Waseem Malik",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bs-se-7b-sec-4515-03-30-pm-05-00-pm",
+      "sr": 37,
+      "slot": "3",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-7B",
+      "course": {
+        "code": "SEC 4515",
+        "title": "Digital Image Processing",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Fadia Shah",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-3a-csc-3105-01-30-pm-02-30-pm",
+      "sr": 38,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3A",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Saad Irfan khan",
+      "room": "NB-207",
+      "online": false,
+      "time": {
+        "raw": "01:30 PM - 02:30 PM",
+        "start": 810,
+        "end": 870
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsai-3a-csc-3206-02-30-pm-03-30-pm",
+      "sr": 39,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3A",
+      "course": {
+        "code": "CSC 3206",
+        "title": "Artificial Intelligence",
+        "credits": "2,0"
+      },
+      "faculty": "Maryam Mir",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "02:30 PM - 03:30 PM",
+        "start": 870,
+        "end": 930
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsai-3d-csc-1201-02-00-pm-03-30-pm",
+      "sr": 40,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3D",
+      "course": {
+        "code": "CSC 1201",
+        "title": "Discrete Mathematical Structures",
+        "credits": "3,0"
+      },
+      "faculty": "Syeda Faiza Raies",
+      "room": "NB-210",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsai-3d-csc-2102-03-30-pm-05-00-pm",
+      "sr": 41,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3D",
+      "course": {
+        "code": "CSC 2102",
+        "title": "Data Structures and Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Syed Muhammad Muslim Rizvi",
+      "room": "NB-210",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsai-3e-csc-1201-12-30-pm-02-00-pm",
+      "sr": 42,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3E",
+      "course": {
+        "code": "CSC 1201",
+        "title": "Discrete Mathematical Structures",
+        "credits": "3,0"
+      },
+      "faculty": "Syeda Faiza Raies",
+      "room": "Auditorium",
+      "online": false,
+      "time": {
+        "raw": "12:30 PM - 02:00 PM",
+        "start": 750,
+        "end": 840
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-3e-csc-1202-02-00-pm-03-30-pm",
+      "sr": 43,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3E",
+      "course": {
+        "code": "CSC 1202",
+        "title": "Multivariate Calculus",
+        "credits": "3,0"
+      },
+      "faculty": "Kurrat ul Ain Kiani",
+      "room": "Auditorium",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-4a-cscl-2203-02-00-pm-04-00-pm",
+      "sr": 44,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4A",
+      "course": {
+        "code": "CSCL 2203",
+        "title": "Lab: Database Systems",
+        "credits": "0,1"
+      },
+      "faculty": "Muhammad Waleed",
+      "room": "Auditorium",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 04:00 PM",
+        "start": 840,
+        "end": 960
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-4a-aic-2401-04-00-pm-05-00-pm",
+      "sr": 45,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4A",
+      "course": {
+        "code": "AIC 2401",
+        "title": "Programming for Artificial Intelligence",
+        "credits": "2,0"
+      },
+      "faculty": "Meesam Raza",
+      "room": "305",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 05:00 PM",
+        "start": 960,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-4b-aic-4802-02-00-pm-03-30-pm",
+      "sr": 46,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4B",
+      "course": {
+        "code": "AIC 4802",
+        "title": "Data Mining",
+        "credits": "3,0"
+      },
+      "faculty": "Immad Ahmed",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 03:30 PM",
+        "start": 840,
+        "end": 930
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-4b-csc-3202-03-30-pm-05-00-pm",
+      "sr": 47,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4B",
+      "course": {
+        "code": "CSC 3202",
+        "title": "Design and Analysis of Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Shahzad Latif",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-4c-aicl-2401-02-00-pm-04-00-pm",
+      "sr": 48,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4C",
+      "course": {
+        "code": "AICL 2401",
+        "title": "Lab: Programming for Artificial Intelligence",
+        "credits": "0,1"
+      },
+      "faculty": "Ahsan Abbas",
+      "room": "Lab 05",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 04:00 PM",
+        "start": 840,
+        "end": 960
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-4c-cscl-3209-04-00-pm-06-00-pm",
+      "sr": 49,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4C",
+      "course": {
+        "code": "CSCL 3209",
+        "title": "Lab: Computer Networks",
+        "credits": "0,1"
+      },
+      "faculty": "Saba Adnan",
+      "room": "Lab 05",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 06:00 PM",
+        "start": 960,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsai-5a-csc-2205-03-30-pm-04-30-pm",
+      "sr": 50,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5A",
+      "course": {
+        "code": "CSC 2205",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Hamza Ahmad",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM- 04:30 PM",
+        "start": 930,
+        "end": 990
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsai-5a-aic-3503-04-30-pm-05-30-pm",
+      "sr": 51,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5A",
+      "course": {
+        "code": "AIC 3503",
+        "title": "Machine Learning",
+        "credits": "2,0"
+      },
+      "faculty": "Nisar Azim",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "04:30 PM - 05:30 PM",
+        "start": 990,
+        "end": 1050
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsai-5b-aic-3501-04-30-pm-05-30-pm",
+      "sr": 52,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5B",
+      "course": {
+        "code": "AIC 3501",
+        "title": "Artificial Neural Networks",
+        "credits": "2,0"
+      },
+      "faculty": "Engr Saad Mazhar Khan",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "04:30 PM - 05:30 PM",
+        "start": 990,
+        "end": 1050
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsai-8a-aic-4703-03-30-pm-05-00-pm",
+      "sr": 53,
+      "slot": "3",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-8A",
+      "course": {
+        "code": "AIC 4703",
+        "title": "Evolutionary Computing",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Asif Mehmood",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 05:00 PM",
+        "start": 930,
+        "end": 1020
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsss-open-ss-4135-02-00-pm-05-00-pm",
+      "sr": 54,
+      "slot": "3",
+      "department": "Social Sciences",
+      "program": "BSSS",
+      "section": "BSSS Open",
+      "course": {
+        "code": "SS 4135",
+        "title": "Educational Psychology",
+        "credits": null
+      },
+      "faculty": "Maria Rafique",
+      "room": "NB-208",
+      "online": false,
+      "time": {
+        "raw": "02:00 PM - 05:00 PM",
+        "start": 840,
+        "end": 1020
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsss-open-ss-4222-02-20-pm-05-20-pm",
+      "sr": 55,
+      "slot": "3",
+      "department": "Social Sciences",
+      "program": "BSSS",
+      "section": "BSSS Open",
+      "course": {
+        "code": "SS 4222",
+        "title": "Strategic Studies (3,0) (Merged with BSSS Open)",
+        "credits": null
+      },
+      "faculty": "Syeda Afroze Gillani",
+      "room": "NB-209",
+      "online": false,
+      "time": {
+        "raw": "02:20 PM - 05:20 PM",
+        "start": 860,
+        "end": 1040
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "3-bsba-4a-bsa-2401-02-20-pm-05-20-pm",
+      "sr": 56,
+      "slot": "3",
+      "department": "Management Sciences",
+      "program": "BSBA",
+      "section": "BSBA-4A",
+      "course": {
+        "code": "BSA 2401",
+        "title": "Calculus for Business",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. M. Daniel Saeed Pirzada",
+      "room": "101",
+      "online": false,
+      "time": {
+        "raw": "02:20 PM - 05:20 PM",
+        "start": 860,
+        "end": 1040
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bba-2-a-ba-1220-02-00-pm-04-00-pm",
+      "sr": 57,
+      "slot": "3",
+      "department": "Management Sciences",
+      "program": "BBA",
+      "section": "BBA-2 A",
+      "course": {
+        "code": "BA 1220",
+        "title": "Understanding of Holy Quran II",
+        "credits": null
+      },
+      "faculty": "Dr. Kifayat Ullah Shah",
+      "room": "ONLINE",
+      "online": true,
+      "time": {
+        "raw": "02:00 PM - 04:00 PM",
+        "start": 840,
+        "end": 960
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsms-3a-md-1220-02-20-pm-05-20-pm",
+      "sr": 58,
+      "slot": "3",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 3A",
+      "course": {
+        "code": "MD 1220",
+        "title": "Understanding of Holy Quran-II",
+        "credits": "1,0"
+      },
+      "faculty": "Hafiz Atiq ur Rehman",
+      "room": "TV Studio",
+      "online": false,
+      "time": {
+        "raw": "02:20 PM - 05:20 PM",
+        "start": 860,
+        "end": 1040
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-bsms-4a-md-2428-02-20-pm-05-20-pm",
+      "sr": 59,
+      "slot": "3",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 4A",
+      "course": {
+        "code": "MD 2428",
+        "title": "Introduction to Advertising Strategy",
+        "credits": "3,0"
+      },
+      "faculty": "Abeerah Mehreen",
+      "room": "208",
+      "online": false,
+      "time": {
+        "raw": "02:20 PM - 05:20 PM",
+        "start": 860,
+        "end": 1040
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-game-major-md-4904-02-20-pm-05-20-pm",
+      "sr": 60,
+      "slot": "3",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "Game Major",
+      "course": {
+        "code": "MD 4904",
+        "title": "Concept Art for Game Environment Design-I",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Naveed Ullah Hashmi",
+      "room": "MCR",
+      "online": false,
+      "time": {
+        "raw": "02:20 PM - 05:20 PM",
+        "start": 860,
+        "end": 1040
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-film-tv-major-md-4825-02-20-pm-05-20-pm",
+      "sr": 61,
+      "slot": "3",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "Film & TV Major",
+      "course": {
+        "code": "MD 4825",
+        "title": "Screenwriting",
+        "credits": "3,0"
+      },
+      "faculty": "Puruesh Majid Chaudhary",
+      "room": "FM Radio",
+      "online": false,
+      "time": {
+        "raw": "02:20 PM - 05:20 PM",
+        "start": 860,
+        "end": 1040
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "3-advertising-major-md-4731-02-20-pm-05-20-pm",
+      "sr": 62,
+      "slot": "3",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "Advertising Major",
+      "course": {
+        "code": "MD 4731",
+        "title": "Advertising Research",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Naveed Ullah Hashmi",
+      "room": "Media Lab",
+      "online": false,
+      "time": {
+        "raw": "02:20 PM - 05:20 PM",
+        "start": 860,
+        "end": 1040
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-5e-csc-3201-05-00-pm-06-30-pm",
+      "sr": 1,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-5E",
+      "course": {
+        "code": "CSC 3201",
+        "title": "Compiler Construction",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Seemab Akhlas",
+      "room": "NB-207",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bs-cs-6a-csc-4717-06-30-pm-08-00-pm",
+      "sr": 2,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6A",
+      "course": {
+        "code": "CSC 4717",
+        "title": "Web Technologies-I",
+        "credits": "3,0"
+      },
+      "faculty": "Awais - Nawaz",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-6a-csc-4101-08-00-pm-09-30-pm",
+      "sr": 3,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6A",
+      "course": {
+        "code": "CSC 4101",
+        "title": "Artificial Intelligence",
+        "credits": "3,0"
+      },
+      "faculty": "Shakeel Ahmad",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-6b-cscl-3205-04-00-pm-06-00-pm",
+      "sr": 4,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6B",
+      "course": {
+        "code": "CSCL 3205",
+        "title": "Lab: Computer Networks and Data Communications",
+        "credits": "0,1"
+      },
+      "faculty": "Wasif Zahoor Chohan",
+      "room": "Lab 06",
+      "online": false,
+      "time": {
+        "raw": "04:00 PM - 06:00 PM",
+        "start": 960,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-6b-csc-3205-06-30-pm-08-00-pm",
+      "sr": 5,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6B",
+      "course": {
+        "code": "CSC 3205",
+        "title": "Computer Networks and Data Communications",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Maria Zuraiz",
+      "room": "302",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-6b-csc-4717-08-00-pm-09-30-pm",
+      "sr": 6,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6B",
+      "course": {
+        "code": "CSC 4717",
+        "title": "Web Technologies-I",
+        "credits": "3,0"
+      },
+      "faculty": "Rana Faisal Hayat",
+      "room": "302",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-6c-csc-4717-06-30-pm-08-00-pm",
+      "sr": 7,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6C",
+      "course": {
+        "code": "CSC 4717",
+        "title": "Web Technologies-I",
+        "credits": "3,0"
+      },
+      "faculty": "Zubair Ahmed Chatta",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-6c-csc-4101-08-00-pm-09-30-pm",
+      "sr": 8,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-6C",
+      "course": {
+        "code": "CSC 4101",
+        "title": "Artificial Intelligence",
+        "credits": "3,0"
+      },
+      "faculty": "Awais - Nawaz",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-7a-csc-4703-05-00-pm-06-30-pm",
+      "sr": 9,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7A",
+      "course": {
+        "code": "CSC 4703",
+        "title": "Applied Data Mining",
+        "credits": "3,0"
+      },
+      "faculty": "Hassan Ayaz",
+      "room": "NB-208",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bs-cs-7b-csc-4504-05-00-pm-06-30-pm",
+      "sr": 10,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7B",
+      "course": {
+        "code": "CSC 4504",
+        "title": "Organizational Behavior",
+        "credits": "3,0"
+      },
+      "faculty": "Junaid Jahangir",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-7b-csc-4703-06-30-pm-08-00-pm",
+      "sr": 11,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7B",
+      "course": {
+        "code": "CSC 4703",
+        "title": "Applied Data Mining",
+        "credits": "3,0"
+      },
+      "faculty": "Hassan Ayaz",
+      "room": "Lab 06",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-7c-csc-4703-05-00-pm-06-30-pm",
+      "sr": 12,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-7C",
+      "course": {
+        "code": "CSC 4703",
+        "title": "Applied Data Mining",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Usman",
+      "room": "NB-203",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bs-cs-8a-csc-4201-05-00-pm-06-30-pm",
+      "sr": 13,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8A",
+      "course": {
+        "code": "CSC 4201",
+        "title": "Information Security",
+        "credits": "3,0"
+      },
+      "faculty": "Amjad Saleem Rana",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bs-cs-8a-csc-4706-06-30-pm-08-00-pm",
+      "sr": 14,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8A",
+      "course": {
+        "code": "CSC 4706",
+        "title": "Digital Image Processing",
+        "credits": "3,0"
+      },
+      "faculty": "Hashim Safdar",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bs-cs-8a-csc-4501-08-00-pm-09-30-pm",
+      "sr": 15,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8A",
+      "course": {
+        "code": "CSC 4501",
+        "title": "Business and Technology Ethics",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Islam",
+      "room": "NB-206",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bs-cs-8b-csc-4501-05-00-pm-06-30-pm",
+      "sr": 16,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8B",
+      "course": {
+        "code": "CSC 4501",
+        "title": "Business and Technology Ethics",
+        "credits": "3,0"
+      },
+      "faculty": "Asma Niaz Awan",
+      "room": "Lab 04",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-8b-csc-4201-06-30-pm-08-00-pm",
+      "sr": 17,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8B",
+      "course": {
+        "code": "CSC 4201",
+        "title": "Information Security",
+        "credits": "3,0"
+      },
+      "faculty": "Amjad Saleem Rana",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-8b-csc-4706-08-00-pm-09-30-pm",
+      "sr": 18,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8B",
+      "course": {
+        "code": "CSC 4706",
+        "title": "Digital Image Processing",
+        "credits": "3,0"
+      },
+      "faculty": "Hashim Safdar",
+      "room": "Digital Lab",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-8c-csc-4201-05-00-pm-06-30-pm",
+      "sr": 19,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8C",
+      "course": {
+        "code": "CSC 4201",
+        "title": "Information Security",
+        "credits": "3,0"
+      },
+      "faculty": "Sulman Asif Cheema",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-8c-csc-4501-06-30-pm-08-00-pm",
+      "sr": 20,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8C",
+      "course": {
+        "code": "CSC 4501",
+        "title": "Business and Technology Ethics",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Islam",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-8c-csc-4706-08-00-pm-09-30-pm",
+      "sr": 21,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8C",
+      "course": {
+        "code": "CSC 4706",
+        "title": "Digital Image Processing",
+        "credits": "3,0"
+      },
+      "faculty": "Usama Khan",
+      "room": "Hall 1A",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-8d-csc-4722-08-00-pm-09-30-pm",
+      "sr": 22,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8D",
+      "course": {
+        "code": "CSC 4722",
+        "title": "Introduction to Blockchain Technology",
+        "credits": "3,0"
+      },
+      "faculty": "Safi Ullah",
+      "room": "206",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-cs-8d-csc-4501-06-30-pm-08-00-pm",
+      "sr": 23,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSCS",
+      "section": "BS(CS)-8D",
+      "course": {
+        "code": "CSC 4501",
+        "title": "Business and Technology Ethics",
+        "credits": "3,0"
+      },
+      "faculty": "Hasnain Tahir",
+      "room": "Hall 1B",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-4a-csc-2203-06-00-pm-07-30-pm",
+      "sr": 25,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4A",
+      "course": {
+        "code": "CSC 2203",
+        "title": "Database Systems",
+        "credits": "3,0"
+      },
+      "faculty": "Reema Tariq",
+      "room": "Lab 01",
+      "online": false,
+      "time": {
+        "raw": "06:00 PM - 07:30 PM",
+        "start": 1080,
+        "end": 1170
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-4b-csc-1202-06-00-pm-07-30-pm",
+      "sr": 26,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4B",
+      "course": {
+        "code": "CSC 1202",
+        "title": "Multivariate Calculus",
+        "credits": "3,0"
+      },
+      "faculty": "Usama Bin Liaqat",
+      "room": "Lab 02",
+      "online": false,
+      "time": {
+        "raw": "06:00 PM - 07:30 PM",
+        "start": 1080,
+        "end": 1170
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-4c-csc-2205-05-00-pm-06-00-pm",
+      "sr": 27,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-4C",
+      "course": {
+        "code": "CSC 2205",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Arfa Asaf",
+      "room": "205",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:00 PM",
+        "start": 1020,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-5a-csc-3209-05-00-pm-06-00-pm",
+      "sr": 28,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5A",
+      "course": {
+        "code": "CSC 3209",
+        "title": "Computer Networks",
+        "credits": "2,0"
+      },
+      "faculty": "Fahad Burhan Ahmad",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:00 PM",
+        "start": 1020,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-5a-csc-1205-06-00-pm-07-30-pm",
+      "sr": 29,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5A",
+      "course": {
+        "code": "CSC 1205",
+        "title": "Technical and Business Writing",
+        "credits": "3,0"
+      },
+      "faculty": "Mudassar Nawaz",
+      "room": "105",
+      "online": false,
+      "time": {
+        "raw": "06:00 PM - 07:30 PM",
+        "start": 1080,
+        "end": 1170
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-5b-sec-3604-05-00-pm-06-00-pm",
+      "sr": 30,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5B",
+      "course": {
+        "code": "SEC 3604",
+        "title": "Software Construction and Development",
+        "credits": "2,0"
+      },
+      "faculty": "Iqra Yasmin",
+      "room": "202",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:00 PM",
+        "start": 1020,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-5b-csc-3209-06-00-pm-07-00-pm",
+      "sr": 31,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-5B",
+      "course": {
+        "code": "CSC 3209",
+        "title": "Computer Networks",
+        "credits": "2,0"
+      },
+      "faculty": "Fahad Burhan Ahmad",
+      "room": "202",
+      "online": false,
+      "time": {
+        "raw": "06:00 PM - 07:00 PM",
+        "start": 1080,
+        "end": 1140
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-6a-csc-4102-05-00-pm-06-30-pm",
+      "sr": 33,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-6A",
+      "course": {
+        "code": "CSC 4102",
+        "title": "Professional Practices",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Ibne Amin",
+      "room": "305",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-6a-sec-4711-06-30-pm-08-00-pm",
+      "sr": 34,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-6A",
+      "course": {
+        "code": "SEC 4711",
+        "title": "Formal Methods in Software Engineering",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Fadia Shah",
+      "room": "306",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-6b-csc-4102-05-00-pm-06-30-pm",
+      "sr": 35,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-6B",
+      "course": {
+        "code": "CSC 4102",
+        "title": "Professional Practices",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Fadia Shah",
+      "room": "306",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-6b-sec-3617-06-30-pm-08-00-pm",
+      "sr": 36,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-6B",
+      "course": {
+        "code": "SEC 3617",
+        "title": "Information Security",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Ibne Amin",
+      "room": "201",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-7a-sec-3612-05-00-pm-06-30-pm",
+      "sr": 37,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-7A",
+      "course": {
+        "code": "SEC 3612",
+        "title": "Mobile Application Development",
+        "credits": "3,0"
+      },
+      "faculty": "Hamza Javed",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-7b-sec-3603-05-00-pm-06-30-pm",
+      "sr": 38,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-7B",
+      "course": {
+        "code": "SEC 3603",
+        "title": "Software Project Management",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Qasim",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-8a-sec-4518-06-30-pm-08-00-pm",
+      "sr": 39,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-8A",
+      "course": {
+        "code": "SEC 4518",
+        "title": "Visual Programming",
+        "credits": "3,0"
+      },
+      "faculty": "Ghaffar Ahmed",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-8a-sec-3309-08-00-pm-09-30-pm",
+      "sr": 40,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-8A",
+      "course": {
+        "code": "SEC 3309",
+        "title": "Organizational Behavior",
+        "credits": "3,0"
+      },
+      "faculty": "Muhamad Nadeem CS",
+      "room": "103",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-8b-sec-4514-06-30-pm-08-00-pm",
+      "sr": 41,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-8B",
+      "course": {
+        "code": "SEC 4514",
+        "title": "Introduction to Data Science",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Qasim",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bs-se-8b-sec-4518-08-00-pm-09-30-pm",
+      "sr": 42,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "BSSE",
+      "section": "BS(SE)-8B",
+      "course": {
+        "code": "SEC 4518",
+        "title": "Visual Programming",
+        "credits": "3,0"
+      },
+      "faculty": "Khawaja Ammad Badar",
+      "room": "104",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-3d-csc-3105-05-00-pm-06-00-pm",
+      "sr": 43,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3D",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Raheel Ahmed",
+      "room": "NB-210",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:00 PM",
+        "start": 1020,
+        "end": 1080
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-3e-csc-3105-05-00-pm-06-00-pm",
+      "sr": 44,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-3E",
+      "course": {
+        "code": "CSC 3105",
+        "title": "Computer Organization and Assembly Language",
+        "credits": "2,0"
+      },
+      "faculty": "Muhammad - Kamran",
+      "room": "Auditorium",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:00 PM",
+        "start": 1020,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-4a-csc-3209-05-00-pm-06-00-pm",
+      "sr": 45,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4A",
+      "course": {
+        "code": "CSC 3209",
+        "title": "Computer Networks",
+        "credits": "2,0"
+      },
+      "faculty": "Zaigham Abbas",
+      "room": "Auditorium",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:00 PM",
+        "start": 1020,
+        "end": 1080
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-4a-csc-3202-06-30-pm-08-00-pm",
+      "sr": 46,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4A",
+      "course": {
+        "code": "CSC 3202",
+        "title": "Design and Analysis of Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Zeeshan",
+      "room": "Auditorium",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-4b-cscl-2203-06-00-pm-08-00-pm",
+      "sr": 47,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4B",
+      "course": {
+        "code": "CSCL 2203",
+        "title": "Lab: Database Systems",
+        "credits": "0,1"
+      },
+      "faculty": "Faisal Ishfaq",
+      "room": "Lab 05",
+      "online": false,
+      "time": {
+        "raw": "06:00 PM - 08:00 PM",
+        "start": 1080,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-4c-csc-3202-06-00-pm-07-30-pm",
+      "sr": 48,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-4C",
+      "course": {
+        "code": "CSC 3202",
+        "title": "Design and Analysis of Algorithms",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Asif Mehmood",
+      "room": "206",
+      "online": false,
+      "time": {
+        "raw": "06:00 PM - 07:30 PM",
+        "start": 1080,
+        "end": 1170
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-5a-aic-3501-05-30-pm-06-30-pm",
+      "sr": 49,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5A",
+      "course": {
+        "code": "AIC 3501",
+        "title": "Artificial Neural Networks",
+        "credits": "2,0"
+      },
+      "faculty": "Muhammad Zeeshan",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 06:30 PM",
+        "start": 1050,
+        "end": 1110
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5a-aic-3502-06-30-pm-08-00-pm",
+      "sr": 50,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5A",
+      "course": {
+        "code": "AIC 3502",
+        "title": "Knowledge Representation and Reasoning",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Azhar Manzoor",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5a-aic-4713-08-00-pm-09-30-pm",
+      "sr": 51,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5A",
+      "course": {
+        "code": "AIC 4713",
+        "title": "Mobile Application Development",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Azhar",
+      "room": "NB-201",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5b-aic-3503-05-30-pm-06-30-pm",
+      "sr": 52,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5B",
+      "course": {
+        "code": "AIC 3503",
+        "title": "Machine Learning",
+        "credits": "2,0"
+      },
+      "faculty": "Sohail Abid",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 06:30 PM",
+        "start": 1050,
+        "end": 1110
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5b-aic-3502-06-30-pm-08-00-pm",
+      "sr": 53,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5B",
+      "course": {
+        "code": "AIC 3502",
+        "title": "Knowledge Representation and Reasoning",
+        "credits": "3,0"
+      },
+      "faculty": "Nisar Azim",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5b-aic-4713-08-00-pm-09-30-pm",
+      "sr": 54,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5B",
+      "course": {
+        "code": "AIC 4713",
+        "title": "Mobile Application Development",
+        "credits": "3,0"
+      },
+      "faculty": "Hafiz Ammar Mazhar Bhutta",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5c-aic-3501-03-30-pm-04-30-pm",
+      "sr": 55,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5C",
+      "course": {
+        "code": "AIC 3501",
+        "title": "Artificial Neural Networks",
+        "credits": "2,0"
+      },
+      "faculty": "Engr Saad Mazhar Khan",
+      "room": "NB-204",
+      "online": false,
+      "time": {
+        "raw": "03:30 PM - 04:30 PM",
+        "start": 930,
+        "end": 990
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5c-csc-2205-04-30-pm-05-30-pm",
+      "sr": 56,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5C",
+      "course": {
+        "code": "CSC 2205",
+        "title": "Operating Systems",
+        "credits": "2,0"
+      },
+      "faculty": "Maryam Mir",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "04:30 PM - 05:30 PM",
+        "start": 990,
+        "end": 1050
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5c-aic-3503-05-30-pm-06-30-pm",
+      "sr": 57,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5C",
+      "course": {
+        "code": "AIC 3503",
+        "title": "Machine Learning",
+        "credits": "2,0"
+      },
+      "faculty": "Nisar Azim",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 06:30 PM",
+        "start": 1050,
+        "end": 1110
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-5c-aic-4713-06-30-pm-08-00-pm",
+      "sr": 58,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-5C",
+      "course": {
+        "code": "AIC 4713",
+        "title": "Mobile Application Development",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Azhar",
+      "room": "NB-202",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsai-7c-csc-4106-05-00-pm-06-30-pm",
+      "sr": 59,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-7C",
+      "course": {
+        "code": "CSC 4106",
+        "title": "Parallel and Distributed Computing",
+        "credits": "3,0"
+      },
+      "faculty": "Hafiz Ammar Mazhar Bhutta",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-7c-csc-4102-06-30-pm-08-00-pm",
+      "sr": 60,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-7C",
+      "course": {
+        "code": "CSC 4102",
+        "title": "Professional Practices",
+        "credits": "3,0"
+      },
+      "faculty": "Saima Akbar",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-7c-aic-4805-08-00-pm-09-30-pm",
+      "sr": 61,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-7C",
+      "course": {
+        "code": "AIC 4805",
+        "title": "Speech Processing",
+        "credits": "3,0"
+      },
+      "faculty": "Saqib Tahir",
+      "room": "102",
+      "online": false,
+      "time": {
+        "raw": "08:00 PM - 09:30 PM",
+        "start": 1200,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-8a-aic-4801-05-00-pm-06-30-pm",
+      "sr": 62,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-8A",
+      "course": {
+        "code": "AIC 4801",
+        "title": "Information Security",
+        "credits": "3,0"
+      },
+      "faculty": "Rana Faisal Hayat",
+      "room": "301",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-8b-aic-4801-05-00-pm-06-30-pm",
+      "sr": 63,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-8B",
+      "course": {
+        "code": "AIC 4801",
+        "title": "Information Security",
+        "credits": "3,0"
+      },
+      "faculty": "Sheikh Abdul Wahab",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "05:00 PM - 06:30 PM",
+        "start": 1020,
+        "end": 1110
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsai-8b-aic-4703-06-30-pm-08-00-pm",
+      "sr": 64,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "BS AI",
+      "section": "BSAI-8B",
+      "course": {
+        "code": "AIC 4703",
+        "title": "Evolutionary Computing",
+        "credits": "3,0"
+      },
+      "faculty": "Saqib Tahir",
+      "room": "204",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 08:00 PM",
+        "start": 1110,
+        "end": 1200
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-bsms-6a-md-4792-05-30-pm-08-30-pm",
+      "sr": 65,
+      "slot": "4",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "BSMS - 6A",
+      "course": {
+        "code": "MD 4792",
+        "title": "Music Production and Design",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Aizad Fayaaz Hashmi",
+      "room": "208",
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 08:30 PM",
+        "start": 1050,
+        "end": 1230
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-ms-cs-1-csc-5102-06-30-pm-09-30-pm",
+      "sr": 66,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "MSCS",
+      "section": "MS(CS)-1",
+      "course": {
+        "code": "CSC 5102",
+        "title": "Theory of Computation",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Muhammad Siraj Rathore",
+      "room": "303",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 09:30 PM",
+        "start": 1110,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-ms-cyber-sec-1-cys-te02-data-and-software-security-06-30-pm-09-30-pm",
+      "sr": 67,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "MS Cyber Sec",
+      "section": "MS(Cyber Sec)-1",
+      "course": {
+        "code": null,
+        "title": "CYS TE02 Data and Software Security",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Muhammad Shiraz",
+      "room": "305",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 09:30 PM",
+        "start": 1110,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-mscs-ms-data-sci-csc-5167-06-30-pm-09-30-pm",
+      "sr": 68,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "MSCS / MS Data Sci",
+      "section": "MSCS/ MS Data Sci",
+      "course": {
+        "code": "CSC 5167",
+        "title": "Deep Learning",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Sajid Ali Khan",
+      "room": "ORIC Hall",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 09:30 PM",
+        "start": 1110,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-ms-data-sci-1-dsc-5101-06-30-pm-09-30-pm",
+      "sr": 69,
+      "slot": "4",
+      "department": "AI & Robotics",
+      "program": "MS Data Science",
+      "section": "MS Data Sci - 1",
+      "course": {
+        "code": "DSC 5101",
+        "title": "Statistical and Mathematical Methods for Data Science",
+        "credits": "3,0"
+      },
+      "faculty": "Tahmina Shoaib Malik",
+      "room": "Lab 03",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 09:30 PM",
+        "start": 1110,
+        "end": 1290
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-electives-cs-cys-5234-06-30-pm-09-30-pm",
+      "sr": 70,
+      "slot": "4",
+      "department": "Computer Sciences",
+      "program": "MS Computer Science",
+      "section": "Electives (CS)",
+      "course": {
+        "code": "CYS 5234",
+        "title": "Network Penetration Testing and Countermeasures",
+        "credits": "3,0"
+      },
+      "faculty": "Muhammad Sibtain Ahmed",
+      "room": "NB-208",
+      "online": false,
+      "time": {
+        "raw": "06:30 PM - 09:30 PM",
+        "start": 1110,
+        "end": 1290
+      },
+      "campus": "HMB (I-8)"
+    },
+    {
+      "id": "4-bsba-4a-bsa-2407-05-30-pm-07-30-pm",
+      "sr": 71,
+      "slot": "4",
+      "department": "Management Sciences",
+      "program": "BSBA",
+      "section": "BSBA-4A",
+      "course": {
+        "code": "BSA 2407",
+        "title": "Technopreneurship/Entrepreneurship and Innovation in Analytics",
+        "credits": "2,0"
+      },
+      "faculty": "Taimor Khan Mahsud",
+      "room": "101",
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 07:30 PM",
+        "start": 1050,
+        "end": 1170
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-phd-ms-ms-8216-05-30-pm-08-30-pm",
+      "sr": 72,
+      "slot": "4",
+      "department": "Management Sciences",
+      "program": "PhD",
+      "section": "PhD MS",
+      "course": {
+        "code": "MS 8216",
+        "title": "Advanced Quantitative Tools for Research",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Muhammad Asif Khan",
+      "room": null,
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 08:30 PM",
+        "start": 1050,
+        "end": 1230
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-game-major-md-4901-05-30-pm-08-30-pm",
+      "sr": 73,
+      "slot": "4",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "Game Major",
+      "course": {
+        "code": "MD 4901",
+        "title": "Advanced Animation for 2D Games",
+        "credits": "3,0"
+      },
+      "faculty": "Syed Muhammad Waqar",
+      "room": "Media Lab",
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 08:30 PM",
+        "start": 1050,
+        "end": 1230
+      },
+      "campus": "H-8"
+    },
+    {
+      "id": "4-elective-md-1216-05-30-pm-08-30-pm",
+      "sr": 74,
+      "slot": "4",
+      "department": "Media Sciences",
+      "program": "BS Media",
+      "section": "Elective",
+      "course": {
+        "code": "MD 1216",
+        "title": "Civilization Studies-II",
+        "credits": "3,0"
+      },
+      "faculty": "Dr. Naveed Ullah Hashmi",
+      "room": "TV Studio",
+      "online": false,
+      "time": {
+        "raw": "05:30 PM - 08:30 PM",
+        "start": 1050,
+        "end": 1230
+      },
+      "campus": "H-8"
+    }
+  ]
+}
