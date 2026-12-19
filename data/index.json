@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:07:37.267Z",
-  "latest": "2026-12-19",
+  "updatedAt": "2026-12-19T18:39:07.611Z",
+  "latest": "2026-12-20",
   "days": [
     {
       "date": "2026-10-08",
@@ -217,6 +217,14 @@
       "fetchedAt": "2026-12-18T19:07:37.247Z",
       "classes": 190,
       "file": "days/2026-12-19.json"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "semester": "Fall 2026",
+      "fetchedAt": "2026-12-19T18:39:07.581Z",
+      "classes": 73,
+      "file": "days/2026-12-20.json"
     }
   ]
 }
